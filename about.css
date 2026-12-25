@@ -1,0 +1,746 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8f6ed;
+    color: #354438;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+body .navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 17px 7%;
+    background: #102f20;
+
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 100;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+body .navbar .logo {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+body .navbar nav {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+
+body .navbar nav a {
+    color: #e4eadf;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+
+    transition: 0.3s ease;
+    white-space: nowrap;
+}
+
+body .navbar nav a:hover,
+body .navbar nav a.active {
+    color: #d4a84e;
+    border-bottom-color: #d4a84e;
+}
+
+
+/* =====================================
+   COMMON STYLES
+===================================== */
+
+.section-label {
+    color: #527c46;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.main-button {
+    display: inline-block;
+
+    margin-top: 22px;
+    padding: 14px 27px;
+
+    background: #d4a84e;
+    color: #102f20;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.main-button:hover {
+    background: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.text-link {
+    display: inline-block;
+    color: #527c46;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 12px;
+    transition: 0.3s ease;
+}
+
+.text-link:hover {
+    color: #102f20;
+    transform: translateX(5px);
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: #183f2b;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.section-heading > p:last-child {
+    color: #687466;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   ABOUT HERO
+===================================== */
+
+.about-hero {
+    min-height: 650px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 9%;
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 39, 24, 0.88),
+            rgba(17, 52, 32, 0.65),
+            rgba(17, 52, 32, 0.20)
+        ),
+        url("https://www.undp.org/sites/g/files/zskgke326/files/2024-12/undp-bhutan-phangyul-farmers-2024.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-hero-content {
+    max-width: 750px;
+    color: #ffffff;
+}
+
+.about-hero .section-label {
+    color: #e7c879;
+}
+
+.about-hero h1 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5.5vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.about-hero-content > p:not(.section-label) {
+    max-width: 570px;
+    color: #f0f2e9;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 25px;
+    right: 7%;
+
+    color: #ffffff;
+    background: rgba(16, 47, 32, 0.72);
+
+    padding: 9px 16px;
+    border-radius: 4px;
+
+    font-size: 12px;
+}
+
+
+/* =====================================
+   WHO WE ARE
+===================================== */
+
+.about-intro {
+    padding: 100px 9%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+
+    background: #f8f6ed;
+}
+
+.about-intro-content h2,
+.story-content h2,
+.bhutan-content h2 {
+    color: #183f2b;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.about-intro-content p:not(.section-label),
+.story-content p:not(.section-label),
+.bhutan-content p:not(.section-label):not(.photo-credit) {
+    color: #687466;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.about-intro-image {
+    width: 100%;
+    background: #ffffff;
+    padding: 11px;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 32px rgba(24, 63, 43, 0.12);
+}
+
+.about-intro-image img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.image-caption {
+    color: #687466;
+    font-size: 11px;
+    padding: 10px 5px 2px;
+}
+
+.image-caption a,
+.photo-credit a {
+    color: #527c46;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   OUR PURPOSE
+===================================== */
+
+.about-purpose {
+    padding: 95px 8%;
+    background: #edf1e7;
+}
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.purpose-card {
+    background: #ffffff;
+    padding: 35px 30px;
+
+    border-radius: 10px;
+    border: 1px solid #e4e9df;
+    border-bottom: 4px solid #527c46;
+
+    transition: 0.3s ease;
+}
+
+.purpose-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(24, 63, 43, 0.11);
+}
+
+.purpose-number {
+    display: inline-block;
+    color: #b38b42;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.purpose-card h3 {
+    color: #183f2b;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 13px;
+}
+
+.purpose-card p {
+    color: #687466;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   OUR STORY
+===================================== */
+
+.about-story {
+    padding: 100px 9%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+
+    background: #ffffff;
+}
+
+.story-image {
+    width: 100%;
+    background: #f8f6ed;
+    padding: 11px;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 32px rgba(24, 63, 43, 0.10);
+}
+
+.story-image img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.story-image .image-caption {
+    padding: 10px 5px 2px;
+}
+
+.story-content h2 {
+    margin-bottom: 22px;
+}
+
+
+/* =====================================
+   WHAT OUR WEBSITE OFFERS
+===================================== */
+
+.about-offers {
+    padding: 95px 8%;
+    background: #f8f6ed;
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.offer-card {
+    background: #ffffff;
+    padding: 32px 28px;
+
+    border-radius: 10px;
+    border: 1px solid #e6e9df;
+
+    transition: 0.3s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(24, 63, 43, 0.10);
+}
+
+.offer-top {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e6efdf;
+    color: #527c46;
+
+    border-radius: 50%;
+    margin-bottom: 20px;
+
+    font-weight: 800;
+}
+
+.offer-top span {
+    font-size: 14px;
+}
+
+.offer-card h3 {
+    color: #183f2b;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    line-height: 1.3;
+    margin-bottom: 13px;
+}
+
+.offer-card p {
+    color: #687466;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.offer-card > a {
+    display: inline-block;
+    color: #527c46;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.offer-card > a:hover {
+    color: #102f20;
+    transform: translateX(4px);
+}
+
+
+/* =====================================
+   BHUTAN FARMING SECTION
+===================================== */
+
+.about-bhutan {
+    padding: 95px 9%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+
+    background: #edf1e7;
+}
+
+.bhutan-photo {
+    background: #ffffff;
+    padding: 11px;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 32px rgba(24, 63, 43, 0.10);
+}
+
+.bhutan-photo img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bhutan-content h2 {
+    margin-bottom: 20px;
+}
+
+.photo-credit {
+    margin-top: 25px;
+    color: #7a8378;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   ENDING SECTION
+===================================== */
+
+.about-ending {
+    padding: 90px 9%;
+    text-align: center;
+
+    background: #173d28;
+    color: #ffffff;
+}
+
+.about-ending .section-label {
+    color: #e7c879;
+}
+
+.about-ending h2 {
+    max-width: 850px;
+    margin: 0 auto 20px;
+
+    color: #ffffff !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.3;
+}
+
+.about-ending > p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto;
+
+    color: #f0f2e9 !important;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.about-footer {
+    padding: 48px 20px;
+    text-align: center;
+    background: #102f20;
+    color: #ffffff;
+}
+
+.about-footer h3 {
+    color: #d4a84e !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.about-footer p {
+    color: #e0e8dc !important;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-footer .copyright {
+    margin-top: 17px;
+    color: #bfcbbd !important;
+    opacity: 0.85;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        gap: 17px;
+    }
+
+    .about-intro,
+    .about-story,
+    .about-bhutan {
+        gap: 35px;
+        padding: 75px 7%;
+    }
+
+    .purpose-grid,
+    .offer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column !important;
+        justify-content: center;
+        text-align: center;
+        padding: 18px 15px;
+        gap: 14px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 10px 17px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .about-hero {
+        min-height: 520px;
+        padding: 75px 7%;
+        background-position: center;
+    }
+
+    .about-hero h1 {
+        font-size: 43px;
+    }
+
+    .about-hero-content > p:not(.section-label) {
+        font-size: 15px;
+    }
+
+    .hero-caption {
+        left: 7%;
+        right: 7%;
+        bottom: 17px;
+        text-align: center;
+    }
+
+    .about-intro,
+    .about-story,
+    .about-bhutan {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 30px;
+    }
+
+    .about-intro-image img,
+    .story-image img,
+    .bhutan-photo img {
+        height: 280px;
+    }
+
+    .purpose-grid,
+    .offer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-purpose,
+    .about-offers {
+        padding: 65px 7%;
+    }
+
+    .section-heading {
+        margin-bottom: 32px;
+    }
+
+    .purpose-card,
+    .offer-card {
+        padding: 27px;
+    }
+
+    .about-ending {
+        padding: 70px 7%;
+    }
+
+}
+
+
+/* =====================================
+   SMALL PHONE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 400px) {
+
+    .navbar .logo {
+        font-size: 22px;
+    }
+
+    .navbar nav {
+        gap: 8px 12px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .about-hero h1 {
+        font-size: 37px;
+    }
+
+    .main-button {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+}
+
+/* =================================
+   MAKE SMALL CONTENT EASIER TO READ
+================================= */
+
+/* Card descriptions */
+.card p,
+.challenge-card p,
+.goal-card p,
+.machine-card p,
+.benefit-card p {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Small descriptive text */
+small,
+.caption,
+.card-description,
+.section-description {
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+/* Text inside content sections */
+section p,
+section li {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Labels and small details */
+.card span,
+.machine-card span,
+.challenge-card span {
+    font-size: 17px !important;
+}

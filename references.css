@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: #f8f6ed;
+    color: #354438;
+}
+
+/* NAVIGATION */
+
+body nav.navbar {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px 7%;
+    background: #183f2b;
+}
+
+body nav.navbar .logo {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+body nav.navbar ul.nav-links {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+body nav.navbar ul.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+body nav.navbar ul.nav-links a:hover,
+body nav.navbar ul.nav-links a.active {
+    color: #d4a84e;
+}
+
+/* HERO */
+
+.references-hero {
+    padding: 100px 8%;
+    text-align: center;
+    background: linear-gradient(
+        rgba(16, 47, 32, 0.94),
+        rgba(24, 63, 43, 0.91)
+    );
+    color: #ffffff;
+}
+
+.reference-label {
+    color: #d4a84e;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.references-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    margin-bottom: 20px;
+}
+
+.references-hero > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #e8eee7;
+}
+
+/* INTRODUCTION */
+
+.references-intro {
+    max-width: 850px;
+    margin: auto;
+    padding: 75px 25px 45px;
+    text-align: center;
+}
+
+.references-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #183f2b;
+    margin-bottom: 20px;
+}
+
+.references-intro p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* REFERENCES */
+
+.references-container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 20px 30px 90px;
+}
+
+.reference-group {
+    margin-bottom: 55px;
+}
+
+.reference-group h2,
+.reference-note h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #183f2b;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #d4a84e;
+}
+
+.reference-entry {
+    background: #ffffff;
+    border-left: 4px solid #527c46;
+    border-radius: 5px;
+    padding: 19px 23px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    box-shadow: 0 4px 14px rgba(24, 63, 43, 0.05);
+}
+
+.reference-entry a {
+    display: block;
+    color: #527c46;
+    text-decoration: underline;
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reference-entry a:hover {
+    color: #183f2b;
+}
+
+/* PRICE NOTE */
+
+.reference-note {
+    background: #e6efdf;
+    border-radius: 8px;
+    padding: 30px;
+    margin-top: 25px;
+}
+
+.reference-note h2 {
+    border: none;
+    margin-bottom: 10px;
+}
+
+.reference-note p {
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.references-footer {
+    background: #102f20;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.references-footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.references-footer span {
+    display: block;
+    color: #dce6d8;
+    margin-bottom: 20px;
+}
+
+.references-footer small {
+    color: #b7c7b7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    body nav.navbar {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    body nav.navbar ul.nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .references-hero {
+        padding: 75px 7%;
+    }
+
+    .references-container {
+        padding: 20px 18px 65px;
+    }
+
+    .reference-group h2,
+    .reference-note h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body nav.navbar ul.nav-links {
+        gap: 12px;
+    }
+
+    body nav.navbar ul.nav-links a {
+        font-size: 12px;
+    }
+
+    .reference-entry {
+        padding: 16px;
+    }
+}
+
+/* =================================
+   MAKE SMALL CONTENT EASIER TO READ
+================================= */
+
+/* Card descriptions */
+.card p,
+.challenge-card p,
+.goal-card p,
+.machine-card p,
+.benefit-card p {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Small descriptive text */
+small,
+.caption,
+.card-description,
+.section-description {
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+/* Text inside content sections */
+section p,
+section li {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Labels and small details */
+.card span,
+.machine-card span,
+.challenge-card span {
+    font-size: 17px !important;
+}

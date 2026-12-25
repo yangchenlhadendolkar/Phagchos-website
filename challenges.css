@@ -1,0 +1,692 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/* =====================================
+   FARMING TOMORROW | CHALLENGES PAGE
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: #f8f6ed;
+    color: #354438;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+body nav.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 18px 7%;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: #ffffff;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 3px 18px rgba(16, 47, 32, 0.07);
+}
+
+body nav.navbar .logo {
+    color: #183f2b !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+body nav.navbar ul.nav-links {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px 27px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+body nav.navbar ul.nav-links li {
+    list-style: none;
+}
+
+body nav.navbar ul.nav-links a {
+    color: #354438 !important;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    padding-bottom: 7px;
+}
+
+body nav.navbar ul.nav-links a:hover,
+body nav.navbar ul.nav-links a.active {
+    color: #527c46 !important;
+    border-bottom: 2px solid #d4a84e;
+}
+
+
+/* =====================================
+   COMMON LABEL
+===================================== */
+
+.challenge-label {
+    color: #b28a3c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.challenge-hero {
+    min-height: 610px;
+    padding: 100px 9%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(12, 43, 27, 0.94),
+            rgba(12, 43, 27, 0.68),
+            rgba(12, 43, 27, 0.22)
+        ),
+        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85')
+        center/cover no-repeat;
+}
+
+.challenge-hero-content {
+    max-width: 760px;
+    position: relative;
+    z-index: 2;
+}
+
+.challenge-hero h1 {
+    color: #ffffff !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 6vw, 72px);
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.challenge-hero-content > p:not(.challenge-label) {
+    max-width: 620px;
+    color: #edf1e9 !important;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.challenge-button {
+    display: inline-block;
+    background: #d4a84e;
+    color: #183f2b !important;
+    padding: 15px 27px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.challenge-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.challenge-hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    right: 8%;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.challenge-intro {
+    padding: 100px 9%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+    background: #f8f6ed;
+}
+
+.challenge-intro-text h2 {
+    color: #183f2b !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 49px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.challenge-intro-text p:not(.challenge-label) {
+    color: #59685a !important;
+    font-size: 16px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+}
+
+.challenge-intro-image {
+    height: 430px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 15px 35px rgba(16, 47, 32, 0.13);
+}
+
+.challenge-intro-image img {
+    height: 100%;
+    object-position: center;
+}
+
+
+/* =====================================
+   CHALLENGE GRID
+===================================== */
+
+.challenges-section {
+    padding: 100px 8%;
+    background: #edf1e7;
+}
+
+.challenge-heading {
+    max-width: 800px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.challenge-heading h2 {
+    color: #183f2b !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.challenge-heading > p:last-child {
+    color: #647163 !important;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.challenge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.challenge-card {
+    background: #ffffff;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 7px 25px rgba(24, 63, 43, 0.07);
+    transition: 0.3s ease;
+    border: 1px solid rgba(24, 63, 43, 0.07);
+}
+
+.challenge-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(24, 63, 43, 0.13);
+}
+
+.challenge-image {
+    height: 235px;
+    position: relative;
+    overflow: hidden;
+    background: #dce5d5;
+}
+
+.challenge-image img {
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.challenge-card:hover .challenge-image img {
+    transform: scale(1.05);
+}
+
+.challenge-number {
+    position: absolute;
+    bottom: 15px;
+    left: 17px;
+    width: 39px;
+    height: 39px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #d4a84e;
+    color: #183f2b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.challenge-card-content {
+    padding: 27px 25px 30px;
+}
+
+.card-category {
+    color: #789064 !important;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.challenge-card-content h3 {
+    color: #183f2b !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 14px;
+}
+
+.challenge-card-content > p:not(.card-category) {
+    color: #667166 !important;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.challenge-impact {
+    margin-top: 22px;
+    padding: 17px;
+    background: #f1f4ec;
+    border-left: 3px solid #d4a84e;
+}
+
+.challenge-impact strong {
+    display: block;
+    color: #183f2b;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.challenge-impact span {
+    display: block;
+    color: #647163;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   FARMER MESSAGE
+===================================== */
+
+.challenge-message {
+    padding: 100px 9%;
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 70px;
+    background: #ffffff;
+}
+
+.message-image {
+    height: 440px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.message-image img {
+    height: 100%;
+    object-position: center;
+}
+
+.message-content h2 {
+    color: #183f2b !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.message-content p:not(.challenge-label) {
+    color: #5e6b60 !important;
+    font-size: 15px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+}
+
+
+/* =====================================
+   SOLUTIONS SECTION
+===================================== */
+
+.challenge-solutions {
+    padding: 90px 10%;
+    text-align: center;
+    background: #e6efdf;
+}
+
+.challenge-solutions h2 {
+    color: #183f2b !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(31px, 4vw, 46px);
+    margin-bottom: 22px;
+}
+
+.challenge-solutions > p:not(.challenge-label) {
+    max-width: 790px;
+    margin: 0 auto 30px;
+    color: #5e6b60 !important;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   ENDING
+===================================== */
+
+.challenge-ending {
+    min-height: 430px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            rgba(12, 43, 27, 0.93),
+            rgba(12, 43, 27, 0.93)
+        ),
+        url('https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=1600&q=85')
+        center/cover no-repeat;
+}
+
+.ending-content {
+    max-width: 850px;
+}
+
+.challenge-ending h2 {
+    color: #ffffff !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(33px, 4.5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 23px;
+}
+
+.challenge-ending .challenge-label {
+    color: #e5c777 !important;
+}
+
+.challenge-ending p:not(.challenge-label) {
+    color: #e5eadf !important;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.challenge-light-button {
+    display: inline-block;
+    padding: 14px 27px;
+    background: #d4a84e;
+    color: #183f2b !important;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.challenge-light-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+body footer.challenge-footer {
+    padding: 48px 20px;
+    background: #102f20 !important;
+    color: #e5eadf !important;
+    text-align: center;
+}
+
+.challenge-footer h3 {
+    color: #e5c777 !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.challenge-footer p {
+    color: #e5eadf !important;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.challenge-footer small {
+    color: #c4d0c1 !important;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .challenge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .challenge-intro,
+    .challenge-message {
+        gap: 35px;
+    }
+
+    body nav.navbar {
+        padding: 18px 5%;
+    }
+
+    body nav.navbar ul.nav-links {
+        gap: 12px 17px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+
+    body nav.navbar {
+        flex-direction: column !important;
+        justify-content: center;
+        padding: 20px 5%;
+        gap: 17px;
+    }
+
+    body nav.navbar ul.nav-links {
+        justify-content: center;
+        gap: 12px 17px;
+    }
+
+    body nav.navbar ul.nav-links a {
+        font-size: 12px;
+    }
+
+    .challenge-hero {
+        min-height: 540px;
+        padding: 75px 7%;
+    }
+
+    .challenge-hero h1 {
+        font-size: 43px;
+    }
+
+    .challenge-hero-content > p:not(.challenge-label) {
+        font-size: 15px;
+    }
+
+    .challenge-hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 9px;
+    }
+
+    .challenge-intro,
+    .challenge-message {
+        grid-template-columns: 1fr;
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .challenge-intro-image,
+    .message-image {
+        height: 300px;
+    }
+
+    .challenges-section {
+        padding: 75px 6%;
+    }
+
+    .challenge-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .challenge-image {
+        height: 245px;
+    }
+
+    .challenge-solutions {
+        padding: 70px 7%;
+    }
+
+    .challenge-ending {
+        padding: 75px 7%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    body nav.navbar .logo {
+        font-size: 23px;
+    }
+
+    body nav.navbar ul.nav-links {
+        gap: 10px 12px;
+    }
+
+    body nav.navbar ul.nav-links a {
+        font-size: 11px;
+    }
+
+    .challenge-hero h1 {
+        font-size: 37px;
+    }
+
+}
+
+/* =================================
+   MAKE SMALL CONTENT EASIER TO READ
+================================= */
+
+/* Card descriptions */
+.card p,
+.challenge-card p,
+.goal-card p,
+.machine-card p,
+.benefit-card p {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Small descriptive text */
+small,
+.caption,
+.card-description,
+.section-description {
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+/* Text inside content sections */
+section p,
+section li {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Labels and small details */
+.card span,
+.machine-card span,
+.challenge-card span {
+    font-size: 17px !important;
+}
+
+/* FORCE ALL CHALLENGES NAV TEXT TO WHITE */
+
+body nav.navbar ul.nav-links li a,
+body nav.navbar ul.nav-links li a:link,
+body nav.navbar ul.nav-links li a:visited,
+body nav.navbar ul.nav-links li a:hover,
+body nav.navbar ul.nav-links li a:active,
+body nav.navbar ul.nav-links li a.active {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+body nav.navbar .logo {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+body nav.navbar {
+    background-color: #102f20 !important;
+}

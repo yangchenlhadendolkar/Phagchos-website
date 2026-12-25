@@ -1,0 +1,842 @@
+/* =========================================
+   FARMING TOMORROW | BHUTAN
+   SHARED WEBSITE DESIGN
+========================================= */
+
+
+/* GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+
+/* COLOUR PALETTE */
+
+:root {
+    --forest: #183f2b;
+    --deep-green: #102f20;
+    --leaf: #527c46;
+    --light-green: #e6efdf;
+    --gold: #d4a84e;
+    --cream: #f8f6ed;
+    --white: #ffffff;
+    --brown: #705b3e;
+    --text: #354438;
+    --muted: #687466;
+}
+
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+p {
+    line-height: 1.8;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 17px 7%;
+    background: var(--deep-green);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+    position: relative;
+    z-index: 100;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo::before {
+    content: "";
+}
+
+.navbar nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+
+.navbar nav a {
+    color: #e4eadf;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+
+    transition: 0.3s ease;
+    white-space: nowrap;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+    display: inline-block;
+
+    background: var(--gold);
+    color: var(--deep-green);
+
+    text-decoration: none;
+    padding: 15px 29px;
+
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--white);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--leaf);
+
+    font-weight: 700;
+    text-decoration: none;
+
+    margin-top: 17px;
+    transition: 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--deep-green);
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   SMALL SECTION LABELS
+========================================= */
+
+.small-title {
+    color: var(--leaf);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+
+/* =========================================
+   HOME HERO
+========================================= */
+
+.hero {
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 9%;
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 39, 24, 0.88),
+            rgba(17, 52, 32, 0.65),
+            rgba(17, 52, 32, 0.18)
+        ),
+        url("https://www.albatros.no/ibepublic/.imaging/focalpoint/3-2/1920x/dam/jcr%3Aade4f1b5-e485-4a92-be50-e4cd90852731/Bhutan_Punakha_green_fields_001_SS.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-content span {
+    display: inline-block;
+
+    color: #e7c879;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(43px, 6vw, 76px);
+    line-height: 1.12;
+
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    max-width: 550px;
+
+    color: #edf0e8;
+    font-size: 17px;
+
+    margin-bottom: 32px;
+}
+
+.hero-note {
+    position: absolute;
+    right: 7%;
+    bottom: 35px;
+
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    background: rgba(16, 47, 32, 0.65);
+    padding: 10px 17px;
+    border-radius: 4px;
+}
+
+
+/* =========================================
+   HOME INTRODUCTION
+========================================= */
+
+.home-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 65px;
+
+    padding: 95px 9%;
+    background: var(--cream);
+}
+
+.intro-text h2 {
+    color: var(--forest);
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+
+    margin-bottom: 22px;
+}
+
+.intro-text p:not(.small-title) {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 13px;
+}
+
+.intro-photo {
+    background: var(--white);
+    padding: 12px;
+    border-radius: 13px;
+
+    box-shadow: 0 12px 35px rgba(24, 63, 43, 0.12);
+}
+
+.intro-photo img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.intro-photo p {
+    color: var(--muted);
+    font-size: 12px;
+    padding: 12px 7px 3px;
+}
+
+
+/* =========================================
+   MACHINES SECTION
+========================================= */
+
+.machines-section {
+    padding: 95px 8%;
+    background: #edf1e7;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--forest);
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.section-heading > p:not(.small-title) {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.machine-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.machine-card {
+    background: var(--white);
+    padding: 30px 25px;
+
+    border-radius: 10px;
+    border-bottom: 4px solid var(--leaf);
+
+    box-shadow: 0 5px 20px rgba(24, 63, 43, 0.06);
+
+    transition: 0.3s ease;
+}
+
+.machine-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(24, 63, 43, 0.12);
+}
+
+.machine-number {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.machine-card h3 {
+    color: var(--forest);
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.machine-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.machines-link {
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+/* =========================================
+   BHUTAN FARMING SECTION
+========================================= */
+
+.bhutan-farming {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 65px;
+
+    padding: 100px 9%;
+    background: var(--white);
+}
+
+.bhutan-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 30px rgba(24, 63, 43, 0.13);
+}
+
+.bhutan-content h2 {
+    color: var(--forest);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.bhutan-content p:not(.small-title) {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+
+/* =========================================
+   FARMING COMPARISON
+========================================= */
+
+.comparison-section {
+    padding: 95px 9%;
+    background: var(--cream);
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+
+    max-width: 1050px;
+    margin: auto;
+}
+
+.comparison-card {
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.comparison-card h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.comparison-card ul {
+    padding-left: 20px;
+}
+
+.comparison-card li {
+    padding: 8px 0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.traditional {
+    background: #eee9dc;
+    border-left: 5px solid var(--brown);
+}
+
+.traditional h3 {
+    color: #604b32;
+}
+
+.modern {
+    background: var(--light-green);
+    border-left: 5px solid var(--leaf);
+}
+
+.modern h3 {
+    color: var(--forest);
+}
+
+
+/* =========================================
+   EXPLORE WEBSITE SECTION
+========================================= */
+
+.explore-section {
+    padding: 95px 8%;
+    background: #edf1e7;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.explore-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-height: 250px;
+    padding: 27px;
+
+    background: var(--white);
+    border-radius: 10px;
+    border: 1px solid #e3e8dc;
+
+    text-decoration: none;
+    color: var(--text);
+
+    transition: 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 25px rgba(24, 63, 43, 0.1);
+}
+
+.explore-card span {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.explore-card h3 {
+    color: var(--forest);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.explore-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.explore-card strong {
+    color: var(--leaf);
+    font-size: 13px;
+    margin-top: auto;
+}
+
+
+/* =========================================
+   HOME ENDING SECTION
+========================================= */
+
+.home-ending {
+    padding: 90px 9%;
+    background:
+        linear-gradient(
+            rgba(16, 47, 32, 0.94),
+            rgba(16, 47, 32, 0.94)
+        );
+
+    text-align: center;
+    color: var(--white);
+}
+
+.home-ending .small-title {
+    color: #e7c879;
+}
+
+.home-ending h2 {
+    max-width: 850px;
+    margin: 0 auto 20px;
+
+    color: var(--white);
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.25;
+}
+
+.home-ending > p:not(.small-title) {
+    max-width: 700px;
+    margin: 0 auto 30px;
+
+    color: #e5eadf;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   GENERAL CONTENT CARDS
+   FOR OTHER WEBSITE PAGES
+========================================= */
+
+.card,
+.challenge-card,
+.technology-card,
+.vision-card {
+    background: var(--white);
+    padding: 30px;
+
+    border-radius: 12px;
+    box-shadow: 0 5px 22px rgba(24, 63, 43, 0.08);
+
+    border-bottom: 4px solid var(--leaf);
+    transition: 0.3s ease;
+}
+
+.card:hover,
+.challenge-card:hover,
+.technology-card:hover,
+.vision-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(24, 63, 43, 0.14);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: var(--deep-green);
+    color: #e5eadf;
+
+    padding: 50px 20px;
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--gold);
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #d4dfd1;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .machine-grid,
+    .explore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-intro,
+    .bhutan-farming {
+        gap: 35px;
+        padding: 75px 7%;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        gap: 18px;
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 18px 15px;
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 9px 17px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 540px;
+        padding: 75px 7%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 10vw, 57px);
+    }
+
+    .hero-content span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-note {
+        right: 7%;
+        left: 7%;
+        bottom: 18px;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    .home-intro,
+    .bhutan-farming {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 30px;
+    }
+
+    .intro-photo img {
+        height: 270px;
+    }
+
+    .bhutan-image img {
+        height: 280px;
+    }
+
+    .machines-section,
+    .comparison-section,
+    .explore-section {
+        padding: 65px 7%;
+    }
+
+    .section-heading {
+        margin-bottom: 32px;
+    }
+
+    .machine-grid,
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .machine-card {
+        padding: 25px;
+    }
+
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-card {
+        padding: 27px;
+    }
+
+    .home-ending {
+        padding: 70px 7%;
+    }
+
+}
+
+
+/* =========================================
+   SMALL PHONE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navbar nav {
+        gap: 8px 12px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .btn {
+        padding: 13px 21px;
+        font-size: 13px;
+    }
+
+}
+
+/* =================================
+   MAKE SMALL CONTENT EASIER TO READ
+================================= */
+
+/* Card descriptions */
+.card p,
+.challenge-card p,
+.goal-card p,
+.machine-card p,
+.benefit-card p {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Small descriptive text */
+small,
+.caption,
+.card-description,
+.section-description {
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+/* Text inside content sections */
+section p,
+section li {
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+}
+
+/* Labels and small details */
+.card span,
+.machine-card span,
+.challenge-card span {
+    font-size: 17px !important;
+}
